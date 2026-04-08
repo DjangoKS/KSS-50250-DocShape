@@ -1,8 +1,8 @@
 {
   "id": "cf629a57-dd78-438f-95b5-b2c5782945a6",
-  "name": "KSS-50250-DocShape",
+  "name": "KSS-DocShape",
   "publisher": "Kronast Software Services",
-  "version": "2026.04.1.0",
+  "version": "2026.04.3.0",
   "brief": "",
   "description": "",
   "privacyStatement": "",
@@ -10,10 +10,17 @@
   "help": "",
   "url": "",
   "logo": "",
-  "dependencies": [],
+  "dependencies": [
+    {
+      "id": "3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c",
+      "name": "Subscription Billing",
+      "publisher": "Microsoft",
+      "version": "26.0.0.0"
+    }
+  ],
   "screenshots": [],
   "platform": "1.0.0.0",
-  "application": "27.0.0.0",
+  "application": "26.0.0.0",
   "idRanges": [
     {
       "from": 50250,

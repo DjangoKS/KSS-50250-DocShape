@@ -132,23 +132,29 @@ Header Section
 KSS-50250-DocShape/
 ├── app.json
 ├── README.md
-├── Enum50250.DocShapeFormat.al
-├── TableExt50250.SalesLineExt.al
-├── TableExt50251.SalesInvoiceLineExt.al
-├── TableExt50252.SalesCrMemoLineExt.al
-├── TableExt50253.SalesShipmentLineExt.al
-├── PageExt50250.SalesOrderSubformExt.al
-├── PageExt50251.SalesInvoiceSubformExt.al
-├── PageExt50252.SalesQuoteSubformExt.al
-├── PageExt50253.SalesCrMemoSubformExt.al
-├── PageExt50254.BlanketSalesOrderSubformExt.al
-├── PageExt50255.SalesReturnOrderSubformExt.al
-├── ReportExt50250.StdSalesInvoiceExt.al
-├── ReportExt50251.StdSalesQuoteExt.al
-├── ReportExt50252.StdSalesOrderConfExt.al
-├── ReportExt50253.StdSalesCrMemoExt.al
-├── ReportExt50254.StdSalesProFormaInvExt.al
-└── Codeunit50250.DocShapeEventSubscribers.al
+└── src/
+    ├── Enum/
+    │   └── Enum50250.DocShapeFormat.al
+    ├── TableExt/
+    │   ├── TableExt50250.SalesLineExt.al
+    │   ├── TableExt50251.SalesInvoiceLineExt.al
+    │   ├── TableExt50252.SalesCrMemoLineExt.al
+    │   └── TableExt50253.SalesShipmentLineExt.al
+    ├── PageExt/
+    │   ├── PageExt50250.SalesOrderSubformExt.al
+    │   ├── PageExt50251.SalesInvoiceSubformExt.al
+    │   ├── PageExt50252.SalesQuoteSubformExt.al
+    │   ├── PageExt50253.SalesCrMemoSubformExt.al
+    │   ├── PageExt50254.BlanketSalesOrderSubformExt.al
+    │   └── PageExt50255.SalesReturnOrderSubformExt.al
+    ├── ReportExt/
+    │   ├── ReportExt50250.StdSalesInvoiceExt.al
+    │   ├── ReportExt50251.StdSalesQuoteExt.al
+    │   ├── ReportExt50252.StdSalesOrderConfExt.al
+    │   ├── ReportExt50253.StdSalesCrMemoExt.al
+    │   └── ReportExt50254.StdSalesProFormaInvExt.al
+    └── Codeunit/
+        └── Codeunit50250.DocShapeEventSubscribers.al
 ```
 
 ## ID Range

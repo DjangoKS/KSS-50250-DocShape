@@ -3,7 +3,7 @@ namespace DefaultPublisher.KSS50250DocShape;
 using Microsoft.Sales.Document;
 using System.Utilities;
 
-reportextension 50251 "KSS Std. Sales Quote Ext" extends "Standard Sales - Quote"
+reportextension 50254 "KSS Std. Sales ProForma Inv" extends "Standard Sales - Pro Forma Inv"
 {
     dataset
     {
@@ -39,10 +39,7 @@ reportextension 50251 "KSS Std. Sales Quote Ext" extends "Standard Sales - Quote
                     NormalItemNo := Line."No.";
                     NormalQuantity := Line.Quantity;
                     NormalUnitOfMeasure := Line."Unit of Measure";
-                    NormalUnitPrice := Line."Unit Price";
-                    NormalLineAmount := Line."Line Amount";
-                    NormalDiscountPct := Format(Line."Line Discount %");
-                    NormalVATPct := Line."VAT %";
+                    GetSalesLineValues(NormalUnitPrice, NormalLineAmount, NormalDiscountPct, NormalVATPct);
                     NormalShipmentDate := Line."Shipment Date";
                 end;
             }
@@ -72,10 +69,7 @@ reportextension 50251 "KSS Std. Sales Quote Ext" extends "Standard Sales - Quote
                     BoldItemNo := Line."No.";
                     BoldQuantity := Line.Quantity;
                     BoldUnitOfMeasure := Line."Unit of Measure";
-                    BoldUnitPrice := Line."Unit Price";
-                    BoldLineAmount := Line."Line Amount";
-                    BoldDiscountPct := Format(Line."Line Discount %");
-                    BoldVATPct := Line."VAT %";
+                    GetSalesLineValues(BoldUnitPrice, BoldLineAmount, BoldDiscountPct, BoldVATPct);
                     BoldShipmentDate := Line."Shipment Date";
                 end;
             }
@@ -105,10 +99,7 @@ reportextension 50251 "KSS Std. Sales Quote Ext" extends "Standard Sales - Quote
                     ItalicItemNo := Line."No.";
                     ItalicQuantity := Line.Quantity;
                     ItalicUnitOfMeasure := Line."Unit of Measure";
-                    ItalicUnitPrice := Line."Unit Price";
-                    ItalicLineAmount := Line."Line Amount";
-                    ItalicDiscountPct := Format(Line."Line Discount %");
-                    ItalicVATPct := Line."VAT %";
+                    GetSalesLineValues(ItalicUnitPrice, ItalicLineAmount, ItalicDiscountPct, ItalicVATPct);
                     ItalicShipmentDate := Line."Shipment Date";
                 end;
             }
@@ -146,4 +137,23 @@ reportextension 50251 "KSS Std. Sales Quote Ext" extends "Standard Sales - Quote
         ItalicDiscountPct: Text;
         ItalicVATPct: Decimal;
         ItalicShipmentDate: Date;
+
+    local procedure GetSalesLineValues(var UnitPrice: Decimal; var LineAmount: Decimal; var DiscountPct: Text; var VATPct: Decimal)
+    var
+        SalesLine: Record "Sales Line";
+    begin
+        // Try to get values directly from Sales Line table
+        if SalesLine.Get(Line."Document Type", Line."Document No.", Line."Line No.") then begin
+            UnitPrice := SalesLine."Unit Price";
+            LineAmount := SalesLine."Line Amount";
+            DiscountPct := Format(SalesLine."Line Discount %");
+            VATPct := SalesLine."VAT %";
+        end else begin
+            // Fallback to Line dataitem values
+            UnitPrice := Line."Unit Price";
+            LineAmount := Line."Line Amount";
+            DiscountPct := Format(Line."Line Discount %");
+            VATPct := Line."VAT %";
+        end;
+    end;
 }
