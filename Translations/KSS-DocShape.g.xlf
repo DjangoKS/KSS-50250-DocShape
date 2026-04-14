@@ -1,0 +1,79 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:oasis:names:tc:xliff:document:1.2 xliff-core-1.2-transitional.xsd">
+  <file datatype="xml" source-language="en-US" target-language="en-US" original="KSS-DocShape">
+    <body>
+      <group id="body">
+        <trans-unit id="PageExtension 516115433 - Control 3395492308 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 884441745">
+          <source>Specifies the format for this line on the printed document.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension KSS Blanket SO Subform Ext - Control KSS Format - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3084408015 - Control 3395492308 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1056066689">
+          <source>Specifies the format for this line on the printed document.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension KSS Sales Cr. Memo Subform Ext - Control KSS Format - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 2203251595 - Control 3395492308 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3689007477">
+          <source>Specifies the format for this line on the printed document.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension KSS Sales Invoice Subform Ext - Control KSS Format - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1224444050 - Control 3395492308 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2026081320">
+          <source>Specifies the format for this line on the printed document.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension KSS Sales Order Subform Ext - Control KSS Format - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1068456454 - Control 3395492308 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 416138076">
+          <source>Specifies the format for this line on the printed document.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension KSS Sales Quote Subform Ext - Control KSS Format - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 889230928 - Control 3395492308 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3053760138">
+          <source>Specifies the format for this line on the printed document.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension KSS Sales Ret. Ord. Subf. Ext - Control KSS Format - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 3849124339 - Field 3395492308 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3059602325">
+          <source>Format</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension KSS Sales Cr.Memo Line Ext - Field KSS Format - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 2447900783 - Field 3395492308 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 2079186865">
+          <source>Format</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension KSS Sales Invoice Line Ext - Field KSS Format - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 4189250064 - Field 3395492308 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 2574427010">
+          <source>Format</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension KSS Sales Line Ext - Field KSS Format - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 2025389160 - Field 3395492308 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 1114148978">
+          <source>Format</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension KSS Sales Shipment Line Ext - Field KSS Format - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 2393246633 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>DocShape Format</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum KSS DocShape Format - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 2393246633 - EnumValue 442768151 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Bold</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum KSS DocShape Format - EnumValue Bold - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 2393246633 - EnumValue 4279250454 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Italic</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum KSS DocShape Format - EnumValue Italic - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Enum 2393246633 - EnumValue 221910773 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Normal</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Enum KSS DocShape Format - EnumValue Normal - Property Caption</note>
+        </trans-unit>
+      </group>
+    </body>
+  </file>
+</xliff>
