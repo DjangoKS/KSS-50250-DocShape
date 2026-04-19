@@ -8,6 +8,11 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">PageExtension KSS Blanket SO Subform Ext - Control KSS Format - Property ToolTip</note>
         </trans-unit>
+        <trans-unit id="PageExtension 3996571305 - Control 3395492308 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3293790807">
+          <source>Specifies the format for this line on the printed document.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension KSS Customer Contracts Ext - Control KSS Format - Property ToolTip</note>
+        </trans-unit>
         <trans-unit id="PageExtension 3084408015 - Control 3395492308 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1056066689">
           <source>Specifies the format for this line on the printed document.</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -33,6 +38,16 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">PageExtension KSS Sales Ret. Ord. Subf. Ext - Control KSS Format - Property ToolTip</note>
         </trans-unit>
+        <trans-unit id="PageExtension 212734065 - Control 3395492308 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 963871647">
+          <source>Specifies the format for this line on the printed document.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension KSS Vendor Contracts Ext - Control KSS Format - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 1729154567 - Field 3395492308 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 607896767">
+          <source>Format</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension KSS Cust. Sub. Contract Ext - Field KSS Format - Property Caption</note>
+        </trans-unit>
         <trans-unit id="TableExtension 3849124339 - Field 3395492308 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3059602325">
           <source>Format</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -52,6 +67,11 @@
           <source>Format</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">TableExtension KSS Sales Shipment Line Ext - Field KSS Format - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 3872681743 - Field 3395492308 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 101571207">
+          <source>Format</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension KSS Vend. Sub. Contract Ext - Field KSS Format - Property Caption</note>
         </trans-unit>
         <trans-unit id="Enum 2393246633 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>DocShape Format</source>
