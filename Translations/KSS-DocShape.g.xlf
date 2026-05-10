@@ -13,6 +13,16 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">PageExtension KSS Customer Contracts Ext - Control KSS Format - Property ToolTip</note>
         </trans-unit>
+        <trans-unit id="PageExtension 922689829 - Control 3395492308 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 896930563">
+          <source>Specifies the format for this line on the printed document.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension KSS Purch. Invoice Subform Ext - Control KSS Format - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1017631807 - Control 3395492308 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 526152577">
+          <source>Specifies the format for this line on the printed document.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension KSS Purchase Order Subform Ext - Control KSS Format - Property ToolTip</note>
+        </trans-unit>
         <trans-unit id="PageExtension 3084408015 - Control 3395492308 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1056066689">
           <source>Specifies the format for this line on the printed document.</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -47,6 +57,16 @@
           <source>Format</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">TableExtension KSS Cust. Sub. Contract Ext - Field KSS Format - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 1413137275 - Field 3395492308 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 2575310733">
+          <source>Format</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension KSS Purch. Inv. Line Ext - Field KSS Format - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 71561865 - Field 3395492308 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 1519909599">
+          <source>Format</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension KSS Purchase Line Ext - Field KSS Format - Property Caption</note>
         </trans-unit>
         <trans-unit id="TableExtension 3849124339 - Field 3395492308 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3059602325">
           <source>Format</source>

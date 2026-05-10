@@ -3,6 +3,9 @@ namespace DefaultPublisher.KSS50250DocShape;
 using Microsoft.Sales.Posting;
 using Microsoft.Sales.Document;
 using Microsoft.Sales.History;
+using Microsoft.Purchases.Posting;
+using Microsoft.Purchases.Document;
+using Microsoft.Purchases.History;
 
 codeunit 50250 "KSS DocShape Event Subscribers"
 {
@@ -22,5 +25,11 @@ codeunit 50250 "KSS DocShape Event Subscribers"
     local procedure OnBeforeSalesShptLineInsert(var SalesShptLine: Record "Sales Shipment Line"; SalesShptHeader: Record "Sales Shipment Header"; SalesLine: Record "Sales Line"; CommitIsSuppressed: Boolean; var IsHandled: Boolean)
     begin
         SalesShptLine."KSS Format" := SalesLine."KSS Format";
+    end;
+
+    [EventSubscriber(ObjectType::Codeunit, Codeunit::"Purch.-Post", OnBeforePurchInvLineInsert, '', false, false)]
+    local procedure OnBeforePurchInvLineInsert(var PurchInvLine: Record "Purch. Inv. Line"; var PurchInvHeader: Record "Purch. Inv. Header"; var PurchaseLine: Record "Purchase Line"; CommitIsSupressed: Boolean; var xPurchaseLine: Record "Purchase Line")
+    begin
+        PurchInvLine."KSS Format" := PurchaseLine."KSS Format";
     end;
 }
