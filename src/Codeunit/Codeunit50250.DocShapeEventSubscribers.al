@@ -6,6 +6,7 @@ using Microsoft.Sales.History;
 using Microsoft.Purchases.Posting;
 using Microsoft.Purchases.Document;
 using Microsoft.Purchases.History;
+using Microsoft.Foundation.ExtendedText;
 
 codeunit 50250 "KSS DocShape Event Subscribers"
 {
@@ -31,5 +32,17 @@ codeunit 50250 "KSS DocShape Event Subscribers"
     local procedure OnBeforePurchInvLineInsert(var PurchInvLine: Record "Purch. Inv. Line"; var PurchInvHeader: Record "Purch. Inv. Header"; var PurchaseLine: Record "Purchase Line"; CommitIsSupressed: Boolean; var xPurchaseLine: Record "Purchase Line")
     begin
         PurchInvLine."KSS Format" := PurchaseLine."KSS Format";
+    end;
+
+    [EventSubscriber(ObjectType::Codeunit, Codeunit::"Transfer Extended Text", OnInsertSalesExtTextRetLastOnBeforeToSalesLineInsert, '', false, false)]
+    local procedure OnBeforeSalesExtTextLineInsert(var ToSalesLine: Record "Sales Line"; var SalesLine: Record "Sales Line"; TempExtTextLine: Record "Extended Text Line" temporary; var NextLineNo: Integer; LineSpacing: Integer; var IsHandled: Boolean)
+    begin
+        ToSalesLine."KSS Format" := TempExtTextLine."KSS Format";
+    end;
+
+    [EventSubscriber(ObjectType::Codeunit, Codeunit::"Transfer Extended Text", OnBeforeToPurchLineInsert, '', false, false)]
+    local procedure OnBeforePurchExtTextLineInsert(var ToPurchLine: Record "Purchase Line"; var PurchLine: Record "Purchase Line"; TempExtTextLine: Record "Extended Text Line" temporary; var NextLineNo: Integer; LineSpacing: Integer; var IsHandled: Boolean)
+    begin
+        ToPurchLine."KSS Format" := TempExtTextLine."KSS Format";
     end;
 }
