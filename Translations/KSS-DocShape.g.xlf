@@ -13,6 +13,11 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">PageExtension KSS Customer Contracts Ext - Control KSS Format - Property ToolTip</note>
         </trans-unit>
+        <trans-unit id="PageExtension 203776703 - Control 3395492308 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1487735065">
+          <source>Specifies the text formatting to apply when this extended text line is printed on documents.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension KSS Extended Text Lines Ext - Control KSS Format - Property ToolTip</note>
+        </trans-unit>
         <trans-unit id="PageExtension 922689829 - Control 3395492308 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 896930563">
           <source>Specifies the format for this line on the printed document.</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -57,6 +62,11 @@
           <source>Format</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">TableExtension KSS Cust. Sub. Contract Ext - Field KSS Format - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 1775328970 - Field 3395492308 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 2510297464">
+          <source>Format</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension KSS Extended Text Line Ext - Field KSS Format - Property Caption</note>
         </trans-unit>
         <trans-unit id="TableExtension 1413137275 - Field 3395492308 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 2575310733">
           <source>Format</source>
